@@ -76,7 +76,7 @@ Data is not sent as one big piece. It is split into many small pieces, sent acro
 - Services can run on **non-standard ports** (for example a web server on 8080). Then the port has to be written after a colon, for example `address:8080`.
 - **Practical:** I connected to a given address and port in a simulation and saw that a port is where a connection actually happens.
 
-### Added by me (not in the room)
+## Key points
 | Service | Port |
 |---------|------|
 | Telnet | 23 |
@@ -120,14 +120,6 @@ Data is not sent as one big piece. It is split into many small pieces, sent acro
 - **DNS:** Domain Name System
 - **SMTP:** Simple Mail Transfer Protocol
 - **DoS:** Denial of Service
-
-## Practice (from memory, out loud)
-1. Explain a packet vs a frame with the envelope and letter.
-2. Say the three steps of the handshake, then how a connection is closed.
-3. Explain TCP vs UDP and give two uses for each.
-4. Say the standard ports for SSH, HTTP, HTTPS, SMB and RDP.
-5. Explain why many connection attempts to different ports from one address is suspicious.
-6. Say the difference between the TTL in a packet and the TTL in DNS.
 
 ## Time and completion
 - Time spent: 30 minutes
