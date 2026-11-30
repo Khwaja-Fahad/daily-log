@@ -60,7 +60,7 @@ A private network is normally reachable only from inside. This room covers how n
 - **VLAN** (Virtual Local Area Network): splits one physical switch into separate virtual networks. Example: two departments both reach the internet but cannot talk to each other. This separation improves security.
 - **Practical:** in a network simulator I sent a TCP packet between computers and read the log to see each step, including the handshake.
 
-## Added by me (not in the room)
+## Key points
 - **NAT (Network Address Translation):** a router lets many private devices share one public IP address by translating addresses. Port forwarding is a NAT rule that sends a chosen port to one inside device.
 - **Private vs public IP:** private addresses (such as 192.168.x.x) work only inside a network, and the public address is what the internet sees.
 - **Default deny:** a good firewall blocks everything and allows only what is needed.
@@ -100,15 +100,6 @@ A private network is normally reachable only from inside. This room covers how n
 - **MAC / IP:** Media Access Control / Internet Protocol
 - **MFA:** Multi-Factor Authentication
 - **ACL:** Access Control List
-
-## Practice (from memory, out loud)
-1. Explain port forwarding in one sentence, and say where it is configured.
-2. Explain the difference between a stateless and a stateful firewall.
-3. List what a firewall rule can be based on.
-4. Explain what a VPN does and name three technologies.
-5. Say the difference between a router, a layer 2 switch and a layer 3 switch.
-6. Explain what a VLAN is and why it improves security.
-7. Say why a firewall and port forwarding are not the same thing.
 
 ## Time and completion
 - Time spent: 30 minutes
