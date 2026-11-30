@@ -68,13 +68,6 @@ SELECT * FROM logins WHERE status = 'failed' ORDER BY time DESC;
 - **CIA:** Confidentiality, Integrity, Availability
 - **IP:** Internet Protocol
 
-## Practice (from memory)
-1. Write a query to show all rows of a table.
-2. Write a query to show only two columns.
-3. Write a query that filters on one value, then sort the result highest first.
-4. Explain in one sentence the difference between a row and a column.
-5. Explain in one sentence why a web application must not trust user input in a database query.
-
 ## Time and completion
 - Time spent: 30 minutes
 - Room completed: 100%
