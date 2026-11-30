@@ -77,12 +77,6 @@ The program picked a secret number, took guesses, and gave a hint ("too low" or 
 - **int:** integer (a whole number)
 - **str:** string (text)
 
-## Practice (from memory, in my own editor)
-1. Write a script with a variable `failed_logins` and an `if` / `elif` / `else` that prints a message for three different ranges.
-2. Write a `while` loop that counts from 1 to 5.
-3. Change the idea: allow only 3 guesses, then print "Locked out".
-4. Next step: write a script that reads a text file of fake log lines and counts the lines containing the word "Failed".
-
 ## Time and completion
 - Time spent: 60 minutes
 - Room completed: 100%
