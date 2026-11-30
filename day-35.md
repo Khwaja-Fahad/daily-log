@@ -83,7 +83,7 @@ Two protocols, with different strengths:
 | 1 | Bits |
 - **PDU** = Protocol Data Unit.
 
-## Added by me: where common devices and tools fit
+## Key points: where common devices and tools fit
 | Device or tool | Layer |
 |----------------|-------|
 | Cable, hub, Wi-Fi radio signal | 1 |
@@ -137,13 +137,6 @@ Two protocols, with different strengths:
 - **ARP:** Address Resolution Protocol
 - **PDU:** Protocol Data Unit
 - **SYN:** Synchronize (the first step of the TCP handshake)
-
-## Practice (from memory, out loud)
-1. Say the seven layers from 7 down to 1, then from 1 up to 7.
-2. Say one job and one example for each layer.
-3. Explain TCP vs UDP with an everyday comparison.
-4. Say which layer a switch, a router and a browser work at.
-5. Pick any security alert idea (for example a port scan) and say which layer it belongs to.
 
 ## Time and completion
 - Time spent: 30 minutes
