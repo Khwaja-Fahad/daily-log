@@ -94,12 +94,6 @@ JavaScript is used in most web pages. It first ran only inside web browsers (cli
 - **I/O:** Input / Output
 - **stdin / stdout:** standard input / standard output
 
-## Practice (from memory)
-1. Write a JavaScript `if` / `else if` / `else` for three ranges of failed logins.
-2. Write a `while` loop that counts from 1 to 5.
-3. Write the same logic in Python, then compare the two.
-4. Open the browser console (F12) and run `console.log("hello")`.
-
 ## Time and completion
 - Time spent: 60 minutes
 - Room completed: 100%
